@@ -17,7 +17,7 @@ The system follows a **decoupled, micro-modular architecture**.
 | **Graph Database**    | Neo4j                                 |
 | **Metadata Store**    | PostgreSQL (with SQLAlchemy/SQLModel) |
 | **Cache**             | Redis                                 |
-| **Object Store**      | MinIO (S3 compatible)                 |
+| **Object Store**      | Localstack(S3)                 |
 | **Embeddings**        | BGE / OpenAI                          |
 | **LLM**               | OpenAI / Llama 3                      |
 | **Observability**     | Prometheus, Grafana, OpenTelemetry    |
