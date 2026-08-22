@@ -5,7 +5,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 class Settings(BaseSettings):
     s3_bucket_name: str
-    s3_endpoint_url: str
+    localstack_endpoint_url: str
     aws_region: str
     aws_access_key_id: str
     aws_secret_access_key: str

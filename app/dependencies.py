@@ -10,7 +10,7 @@ def get_s3_service() -> S3Service:
 
     return S3Service(
         bucket_name=settings.s3_bucket_name,
-        endpoint_url=settings.s3_endpoint_url,
+        endpoint_url=settings.localstack_endpoint_url,
         region_name=settings.aws_region,
         access_key=settings.aws_access_key_id,
         secret_key=settings.aws_secret_access_key,
